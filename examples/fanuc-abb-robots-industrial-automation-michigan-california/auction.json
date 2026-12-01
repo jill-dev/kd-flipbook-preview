@@ -3,7 +3,7 @@
   "title": "Fanuc Robots! Surplus Industrial Automation Acquired from a USA-Based Clean Energy Components Manufacturer",
   "displayTitle": "Fanuc Robots! Surplus Industrial Automation, Imlay City, Michigan & West Sacramento, California",
   "pdfName": "Fanuc-Robots-Surplus-Industrial-Automation-Imlay-City-Michigan-West-Sacramento-California.pdf",
-  "subtitle": "Two Locations, Imlay City, Michigan & West Sacramento, California — 45 Industrial Robots: Fanuc M-20iA, M-20iA/35M, M-20iB/25, M-710iC/12L & LR Mate 200iD/7L, ABB IRB to 2024, Kawasaki, Yaskawa Motoman & Epson SCARA",
+  "subtitle": "Imlay City, Michigan & West Sacramento, California — 45 Industrial Robots by Fanuc, ABB, Kawasaki, Yaskawa Motoman & Epson",
   "badge": "Robots & Industrial Automation",
   "closing": {
     "label": "Lots Start Closing",
@@ -113,5 +113,6 @@
     "noRigger": true,
     "hideOnsite": true
   },
-  "measurementId": null
+  "measurementId": null,
+  "headlineSize": 32
 }
