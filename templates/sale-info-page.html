@@ -63,10 +63,12 @@
             <p class="body">{{linkify saleInfo.salesTax}}</p>
           </div>
           {{/if}}
+          {{#if saleInfo.machineryNotes}}
           <div class="block">
             <p class="label">Machinery Removal Notes</p>
             <p class="body">{{linkify saleInfo.machineryNotes}}</p>
           </div>
+          {{/if}}
           {{#if saleInfo.truckingCompanies}}
           <div class="contacts">
             <p class="heading2">Trucking Companies</p>
@@ -85,21 +87,24 @@
         <div class="col">
           <div class="block">
             <p class="label">Inspection Location</p>
-            <p class="body big">{{saleInfo.location}}</p>
+            <p class="body big" style="white-space: pre-line;">{{saleInfo.location}}</p>
           </div>
           <div class="block">
             <p class="label">Removal Dates</p>
             <p class="body big" style="white-space: pre-line;">{{saleInfo.removalDates}}</p>
           </div>
           <div class="callout">{{linkify saleInfo.removalWarning}}</div>
+          {{#unless saleInfo.hideOnsite}}
           <div class="contacts">
             <p class="heading2">Onsite Contacts &amp; Logistics</p>
             <div class="contacts-grid">
+{{#if saleInfo.onsiteContact}}
               <div class="ccard">
                 <p class="clabel">Onsite Removal Contact</p>
                 <p class="cname">{{saleInfo.onsiteContact.name}}</p>
                 {{#if saleInfo.onsiteContact.phone}}<p class="cinfo"><a href="{{tel saleInfo.onsiteContact.phone}}" style="color:inherit;">{{saleInfo.onsiteContact.phone}}</a></p>{{/if}}
               </div>
+              {{/if}}
               {{#if saleInfo.riggers}}
               {{#each saleInfo.riggers}}
               <div class="ccard">
@@ -108,12 +113,12 @@
                 <p class="cinfo">{{#if contact}}{{contact}} &middot; {{/if}}{{#if email}}<a href="mailto:{{email}}" style="color:inherit;">{{email}}</a> &middot; {{/if}}<a href="{{tel phone}}" style="color:inherit;">{{phone}}</a></p>
               </div>
               {{/each}}
-              {{else}}
+              {{else}}{{#unless saleInfo.noRigger}}
               <div class="ccard">
                 <p class="clabel">Local Rigger</p>
                 <p class="cname">To Be Announced</p>
               </div>
-              {{/if}}
+              {{/unless}}{{/if}}
               {{#if saleInfo.serviceTech}}
               <div class="ccard">
                 <p class="clabel">Service Tech</p>
@@ -123,6 +128,7 @@
               {{/if}}
             </div>
           </div>
+          {{/unless}}
         </div>
       </div>
     </div>
